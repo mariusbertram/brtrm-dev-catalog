@@ -11,3 +11,4 @@ Stable:
   - Image: ghcr.io/mariusbertram/oc-mirror-operator-bundle@sha256:7cd7cd2756ed5ccb79be055535aa61e05fa0d19ec26898071c335ad54a8cb7fb
   - Image: ghcr.io/mariusbertram/oc-mirror-operator-bundle@sha256:2f491cc6ddd2d0a16ff865a266325efdf5eacd4b0444249bb728970b90313947
   - Image: ghcr.io/mariusbertram/oc-mirror-operator-bundle@sha256:ea83e6c730508172acc4b0a15e361eca73898d3d04a745fe9b6c2ba8dbdcd1ae
+  - Image: ghcr.io/mariusbertram/oc-mirror-operator-bundle@sha256:98a86bc70c5956d64310c63439fef6edc090493ab1a4817d2325c3ec242c48d0
