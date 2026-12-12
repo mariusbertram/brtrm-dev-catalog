@@ -4,3 +4,4 @@ GenerateMinorChannels: true
 Stable:
   Bundles:
   - Image: ghcr.io/mariusbertram/oc-mirror-operator-bundle@sha256:98a86bc70c5956d64310c63439fef6edc090493ab1a4817d2325c3ec242c48d0
+  - Image: ghcr.io/mariusbertram/oc-mirror-operator-bundle@sha256:f9c740dccf73bc14746cc5083268d66ff04534084c606e67e719eff0ab51ed60
